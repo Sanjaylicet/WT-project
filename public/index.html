@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickMart - 15 Minute Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: var(--primary-color);">
+                    <i class="fas fa-shipping-fast"></i> QuickMart
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for groceries, snacks...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="cart.html" class="nav-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    Cart
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="login.html" class="nav-login">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero-banner">
+            <h1>Groceries in 15 minutes</h1>
+            <p>Get your favorite products delivered to your door.</p>
+        </section>
+
+        <h2>Shop by Category</h2>
+        <section class="category-grid">
+            <div class="category-card">Fruits & Veg</div>
+            <div class="category-card">Dairy & Eggs</div>
+            <div class="category-card">Bakery</div>
+            <div class="category-card">Snacks</div>
+            <div class="category-card">Beverages</div>
+        </section>
+
+        <h2>Popular Products</h2>
+        <section class="product-grid">
+
+            <div class="product-card" data-id="1" data-name="Organic Bananas" data-price="129" data-image="/images/bananas.png">
+                <div class="product-image">
+                    <img src="/images/bananas.png" alt="Organic Bananas">
+                </div>
+                <div class="product-info">
+                    <p class="product-price">₹129</p>
+                    <h3 class="product-name">Organic Bananas</h3>
+                    <p class="product-unit">approx. 1.5 lbs</p>
+                </div>
+                <button class="btn-add-to-cart">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+
+            <div class="product-card" data-id="2" data-name="Fresh Milk (1L)" data-price="249" data-image="/images/milk.png">
+                <div class="product-image">
+                    <img src="/images/milk.png" alt="Fresh Milk">
+                </div>
+                <div class="product-info">
+                    <p class="product-price">₹249</p>
+                    <h3 class="product-name">Fresh Milk (1L)</h3>
+                    <p class="product-unit">Whole Milk</p>
+                </div>
+                <button class="btn-add-to-cart">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+
+            <div class="product-card" data-id="3" data-name="Sourdough Bread" data-price="499" data-image="/images/bread.png">
+                <div class="product-image">
+                    <img src="/images/bread.png" alt="Sourdough Bread">
+                </div>
+                <div class="product-info">
+                    <p class="product-price">₹499</p>
+                    <h3 class="product-name">Sourdough Bread</h3>
+                    <p class="product-unit">1 loaf</p>
+                </div>
+                <button class="btn-add-to-cart">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+
+            <div class="product-card" data-id="4" data-name="Kettle Cooked Chips" data-price="399" data-image="/images/chips.png">
+                <div class="product-image">
+                    <img src="/images/chips.png" alt="Kettle Cooked Chips">
+                </div>
+                <div class="product-info">
+                    <p class="product-price">₹399</p>
+                    <h3 class="product-name">Kettle Cooked Chips</h3>
+                    <p class="product-unit">Sea Salt</p>
+                </div>
+                <button class="btn-add-to-cart">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+
+        </section>
+    </main>
+    
+    <script src="app.js"></script>
+
+</body>
+</html>
